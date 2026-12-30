@@ -46,4 +46,18 @@ Suggested flow: describe the page -> build with the components -> "audit with im
 WebGL components must be loaded client-side only (`dynamic(..., { ssr: false })` from a `"use client"` file), as in `site/app/page.tsx`.
 
 ## Licenses
-Third-party licenses are in `third-party-licenses/`. Sources: pbakaus/impeccable, greensock/gsap-skills, jakubkrehel/make-interfaces-feel-better, Jakubantalik/transitions.dev, paper-design/liquid-logo.
+
+Original Website Toolkit code and documentation owned by Uduak Inwang are available under the [MIT License](LICENSE), including original starter code and integration examples in `site/`.
+
+Third-party code, copied skills, agents, reference applications, assets and dependencies are **not** relicensed by this grant. They retain their respective upstream licenses and copyright notices. See `third-party-licenses/` and any license files alongside the relevant code.
+
+| Bundled material | Upstream license |
+|---|---|
+| GSAP skills | [MIT](third-party-licenses/gsap-skills-LICENSE) |
+| Impeccable skills and agents | [Apache-2.0](third-party-licenses/impeccable-LICENSE) |
+| Make Interfaces Feel Better | [MIT](third-party-licenses/make-interfaces-feel-better-LICENSE) |
+| Transitions.dev skills and snippets | [Transitions.dev License](third-party-licenses/transitions.dev-LICENSE), including redistribution restrictions |
+| Liquid Logo reference application | [PolyForm Shield 1.0.0](reference/liquid-logo/LICENSE), including noncompetition restrictions |
+
+This is a mixed-license repository: the MIT license does not apply to the complete bundle. Third-party trademarks and brand assets are not covered by the MIT grant. Review upstream terms before redistributing those materials.
+
